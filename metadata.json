@@ -1,0 +1,6 @@
+{
+  "name": "FrameVault",
+  "description": "Search, preview, curate, and download royalty-free stock photos and video clips powered by the Pixabay API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
